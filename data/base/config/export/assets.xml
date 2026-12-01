@@ -37,7 +37,7 @@
     -->
 
     <!-- Include the participant colors from the include file -->
-    <Include File="ParticipantColors.include.xml" />
+    <Include File="participant_colors.include.xml" />
 
 
     <!-- START: ============================ Register custom colors ========================= -->
